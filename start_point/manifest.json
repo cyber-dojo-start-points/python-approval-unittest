@@ -1,14 +1,14 @@
 {
-  "display_name": "Python 3.15.2, unittest-approval 21.1.0",
+  "display_name": "Python 3.15.2, unittest-approval 21.1.3",
   "language": [
     "Python",
     "3.15.2"
   ],
   "test_framework": [
     "unittest-approval",
-    "21.1.0"
+    "21.1.3"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/python_approval_unittest:5da2ea4@sha256:8bf60d685eb53fcabf063dde51ee3ac043e6ab1b821fbc07a03263bd52eb4e96",
+  "image_name": "ghcr.io/cyber-dojo-languages/python_approval_unittest:629e345@sha256:ca3fc3b0cb1a70eaf586f21df34dd235771a56875601dab36bc5ca9bc1769e72",
   "visible_filenames": [
     "hiker.py",
     "test_hiker.py",
